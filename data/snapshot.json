@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T21:09:41.901Z",
-  "lastSuccessAt": "2026-12-27T21:09:41.901Z",
+  "generatedAt": "2026-12-28T07:34:00.106Z",
+  "lastSuccessAt": "2026-12-28T07:34:00.106Z",
   "isFallback": false,
   "source": {
     "repo": "Tonightthestarry/-github-push-dashboard",
     "workflow": "GitHub Daily Push",
     "schedule": "0 1,9,17 * * *",
-    "runId": "52171886840",
-    "runUrl": "https://github.com/Tonightthestarry/-github-push-dashboard/actions/runs/52171886840",
+    "runId": "52248830891",
+    "runUrl": "https://github.com/Tonightthestarry/-github-push-dashboard/actions/runs/52248830891",
     "scope": "画像方向 软件测试与质量保障、AI Agent / RAG、大数据 Spark/Hadoop、数据分析与可视化、机器学习与计算机视觉、Java 全栈与后端工程、跨境电商与爬虫运营、自动化与效率工具 + 关注仓库 Releases + arXiv 论文 + 技术资讯",
     "profileDriven": true,
     "directions": [
@@ -55,10 +55,10 @@
           "url": "https://github.com/microsoft/playwright",
           "source": "microsoft/playwright",
           "summary": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
-          "publishedAt": "2026-12-27T20:42:58Z",
+          "publishedAt": "2026-12-27T22:43:20Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 103622,
+          "stars": 103668,
           "starsToday": null,
           "topics": [
             "automation",
@@ -74,12 +74,12 @@
             "test-automation",
             "testing"
           ],
-          "forks": 7337,
-          "openIssues": 30,
+          "forks": 7343,
+          "openIssues": 36,
           "archived": false,
           "createdAt": "2019-11-15T18:32:42Z",
-          "pushedAt": "2026-12-27T20:42:58Z",
-          "sizeKb": 251296,
+          "pushedAt": "2026-12-27T22:43:20Z",
+          "sizeKb": 251325,
           "direction": "软件测试与质量保障"
         },
         {
@@ -90,7 +90,7 @@
           "publishedAt": "2026-12-27T04:01:39Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 96011,
+          "stars": 96012,
           "starsToday": null,
           "topics": [
             "automation",
@@ -103,8 +103,8 @@
             "testing",
             "web"
           ],
-          "forks": 9590,
-          "openIssues": 206,
+          "forks": 9592,
+          "openIssues": 208,
           "archived": false,
           "createdAt": "2017-05-09T22:16:13Z",
           "pushedAt": "2026-12-27T04:01:39Z",
@@ -116,10 +116,10 @@
           "url": "https://github.com/cypress-io/cypress",
           "source": "cypress-io/cypress",
           "summary": "Fast, easy and reliable testing for anything that runs in a browser.",
-          "publishedAt": "2026-12-27T20:23:53Z",
+          "publishedAt": "2026-12-28T04:40:12Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 51127,
+          "stars": 51128,
           "starsToday": null,
           "topics": [
             "ai-testing",
@@ -135,12 +135,12 @@
             "javascript",
             "nodejs"
           ],
-          "forks": 3554,
-          "openIssues": 825,
+          "forks": 3555,
+          "openIssues": 826,
           "archived": false,
           "createdAt": "2015-03-04T00:46:28Z",
-          "pushedAt": "2026-12-27T20:23:53Z",
-          "sizeKb": 609974,
+          "pushedAt": "2026-12-28T04:40:12Z",
+          "sizeKb": 610023,
           "direction": "软件测试与质量保障"
         },
         {
@@ -148,10 +148,10 @@
           "url": "https://github.com/usebruno/bruno",
           "source": "usebruno/bruno",
           "summary": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
-          "publishedAt": "2026-12-26T22:07:34Z",
+          "publishedAt": "2026-12-28T06:58:25Z",
           "type": "trending",
           "language": "JavaScript",
-          "stars": 49041,
+          "stars": 49047,
           "starsToday": null,
           "topics": [
             "api-client",
@@ -167,12 +167,12 @@
             "opensource",
             "rest-api"
           ],
-          "forks": 3306,
-          "openIssues": 2053,
+          "forks": 3304,
+          "openIssues": 2049,
           "archived": false,
           "createdAt": "2022-09-27T20:51:45Z",
-          "pushedAt": "2026-12-26T22:07:34Z",
-          "sizeKb": 73876,
+          "pushedAt": "2026-12-28T06:58:25Z",
+          "sizeKb": 74031,
           "direction": "软件测试与质量保障"
         },
         {
@@ -180,10 +180,10 @@
           "url": "https://github.com/babalae/better-genshin-impact",
           "source": "babalae/better-genshin-impact",
           "summary": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact",
-          "publishedAt": "2026-12-27T09:23:29Z",
+          "publishedAt": "2026-12-28T03:34:37Z",
           "type": "trending",
           "language": "C#",
-          "stars": 19280,
+          "stars": 19291,
           "starsToday": null,
           "topics": [
             "auto-play-game",
@@ -193,12 +193,12 @@
             "genshin-impact",
             "yuanshen"
           ],
-          "forks": 1469,
-          "openIssues": 634,
+          "forks": 1471,
+          "openIssues": 635,
           "archived": false,
           "createdAt": "2023-08-27T01:02:45Z",
-          "pushedAt": "2026-12-27T09:23:29Z",
-          "sizeKb": 382459,
+          "pushedAt": "2026-12-28T03:34:37Z",
+          "sizeKb": 382479,
           "direction": "软件测试与质量保障"
         },
         {
@@ -206,10 +206,10 @@
           "url": "https://github.com/dagger/dagger",
           "source": "dagger/dagger",
           "summary": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
-          "publishedAt": "2026-12-27T20:57:10Z",
+          "publishedAt": "2026-12-28T07:33:08Z",
           "type": "trending",
           "language": "Go",
-          "stars": 16860,
+          "stars": 16869,
           "starsToday": null,
           "topics": [
             "agents",
@@ -224,11 +224,11 @@
             "workflows"
           ],
           "forks": 990,
-          "openIssues": 380,
+          "openIssues": 379,
           "archived": false,
           "createdAt": "2019-11-20T01:31:51Z",
-          "pushedAt": "2026-12-27T20:57:10Z",
-          "sizeKb": 322064,
+          "pushedAt": "2026-12-28T07:33:08Z",
+          "sizeKb": 322344,
           "direction": "软件测试与质量保障"
         },
         {
@@ -236,10 +236,10 @@
           "url": "https://github.com/affaan-m/ECC",
           "source": "affaan-m/ECC",
           "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-          "publishedAt": "2026-12-23T12:51:01Z",
+          "publishedAt": "2026-12-28T04:55:52Z",
           "type": "trending",
           "language": "JavaScript",
-          "stars": 330360,
+          "stars": 330599,
           "starsToday": null,
           "topics": [
             "ai-agents",
@@ -251,12 +251,12 @@
             "mcp",
             "productivity"
           ],
-          "forks": 48119,
-          "openIssues": 296,
+          "forks": 48142,
+          "openIssues": 312,
           "archived": false,
           "createdAt": "2026-01-18T00:51:51Z",
-          "pushedAt": "2026-12-23T12:51:01Z",
-          "sizeKb": 69248,
+          "pushedAt": "2026-12-28T04:55:52Z",
+          "sizeKb": 68255,
           "direction": "AI Agent / RAG"
         },
         {
@@ -264,10 +264,10 @@
           "url": "https://github.com/NousResearch/hermes-agent",
           "source": "NousResearch/hermes-agent",
           "summary": "The agent that grows with you",
-          "publishedAt": "2026-12-27T21:07:51Z",
+          "publishedAt": "2026-12-28T07:33:10Z",
           "type": "trending",
           "language": "Python",
-          "stars": 276669,
+          "stars": 276760,
           "starsToday": null,
           "topics": [
             "ai",
@@ -283,12 +283,12 @@
             "llm",
             "nous-research"
           ],
-          "forks": 63576,
-          "openIssues": 59413,
+          "forks": 63616,
+          "openIssues": 59207,
           "archived": false,
           "createdAt": "2025-07-22T22:22:28Z",
-          "pushedAt": "2026-12-27T21:07:51Z",
-          "sizeKb": 1898936,
+          "pushedAt": "2026-12-28T07:33:10Z",
+          "sizeKb": 1906016,
           "direction": "AI Agent / RAG"
         },
         {
@@ -296,10 +296,10 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "source": "firecrawl/firecrawl",
           "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "publishedAt": "2026-12-27T20:34:26Z",
+          "publishedAt": "2026-12-28T07:02:16Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 224585,
+          "stars": 224715,
           "starsToday": null,
           "topics": [
             "ai",
@@ -315,12 +315,12 @@
             "scraper",
             "scraping"
           ],
-          "forks": 11723,
-          "openIssues": 1188,
+          "forks": 11726,
+          "openIssues": 1195,
           "archived": false,
           "createdAt": "2024-04-15T21:02:29Z",
-          "pushedAt": "2026-12-27T20:34:26Z",
-          "sizeKb": 199559,
+          "pushedAt": "2026-12-28T07:02:16Z",
+          "sizeKb": 199841,
           "direction": "AI Agent / RAG"
         },
         {
@@ -331,7 +331,7 @@
           "publishedAt": "2026-12-14T17:44:57Z",
           "type": "trending",
           "language": "JavaScript",
-          "stars": 220525,
+          "stars": 220728,
           "starsToday": null,
           "topics": [
             "agent-skills",
@@ -345,8 +345,8 @@
             "prompt-engineering",
             "yagni"
           ],
-          "forks": 13114,
-          "openIssues": 487,
+          "forks": 13133,
+          "openIssues": 491,
           "archived": false,
           "createdAt": "2026-06-12T00:52:37Z",
           "pushedAt": "2026-12-14T17:44:57Z",
@@ -358,10 +358,10 @@
           "url": "https://github.com/langgenius/dify",
           "source": "langgenius/dify",
           "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-          "publishedAt": "2026-12-27T21:08:12Z",
+          "publishedAt": "2026-12-28T07:31:23Z",
           "type": "trending",
           "language": "Python",
-          "stars": 163827,
+          "stars": 163851,
           "starsToday": null,
           "topics": [
             "agent",
@@ -377,12 +377,12 @@
             "llm",
             "low-code"
           ],
-          "forks": 26012,
-          "openIssues": 1786,
+          "forks": 26018,
+          "openIssues": 1791,
           "archived": false,
           "createdAt": "2023-04-12T07:40:24Z",
-          "pushedAt": "2026-12-27T21:08:12Z",
-          "sizeKb": 863947,
+          "pushedAt": "2026-12-28T07:31:23Z",
+          "sizeKb": 866108,
           "direction": "AI Agent / RAG"
         },
         {
@@ -393,7 +393,7 @@
           "publishedAt": "2026-12-27T09:36:12Z",
           "type": "trending",
           "language": "Python",
-          "stars": 151259,
+          "stars": 151273,
           "starsToday": null,
           "topics": [
             "agents",
@@ -409,8 +409,8 @@
             "langchain",
             "langgraph"
           ],
-          "forks": 25402,
-          "openIssues": 883,
+          "forks": 25406,
+          "openIssues": 884,
           "archived": false,
           "createdAt": "2022-10-17T02:58:36Z",
           "pushedAt": "2026-12-27T09:36:12Z",
@@ -425,7 +425,7 @@
           "publishedAt": "2026-12-27T12:38:53Z",
           "type": "trending",
           "language": "Jupyter Notebook",
-          "stars": 47632,
+          "stars": 47637,
           "starsToday": null,
           "topics": [
             "course",
@@ -556,10 +556,10 @@
           "url": "https://github.com/grafana/grafana",
           "source": "grafana/grafana",
           "summary": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-          "publishedAt": "2026-12-27T21:05:57Z",
+          "publishedAt": "2026-12-28T07:18:39Z",
           "type": "trending",
           "language": "Go",
-          "stars": 78612,
+          "stars": 78624,
           "starsToday": null,
           "topics": [
             "alerting",
@@ -575,12 +575,12 @@
             "metrics",
             "monitoring"
           ],
-          "forks": 15131,
-          "openIssues": 3151,
+          "forks": 15132,
+          "openIssues": 3140,
           "archived": false,
           "createdAt": "2013-12-11T15:59:56Z",
-          "pushedAt": "2026-12-27T21:05:57Z",
-          "sizeKb": 2281751,
+          "pushedAt": "2026-12-28T07:18:39Z",
+          "sizeKb": 2282249,
           "direction": "数据分析与可视化"
         },
         {
@@ -588,10 +588,10 @@
           "url": "https://github.com/metabase/metabase",
           "source": "metabase/metabase",
           "summary": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
-          "publishedAt": "2026-12-27T21:01:13Z",
+          "publishedAt": "2026-12-28T07:33:30Z",
           "type": "trending",
           "language": "Clojure",
-          "stars": 51150,
+          "stars": 51156,
           "starsToday": null,
           "topics": [
             "analytics",
@@ -607,12 +607,12 @@
             "metabase",
             "mysql"
           ],
-          "forks": 7181,
-          "openIssues": 4769,
+          "forks": 7182,
+          "openIssues": 4790,
           "archived": false,
           "createdAt": "2015-02-02T19:25:47Z",
-          "pushedAt": "2026-12-27T21:01:13Z",
-          "sizeKb": 2696576,
+          "pushedAt": "2026-12-28T07:33:30Z",
+          "sizeKb": 2698422,
           "direction": "数据分析与可视化"
         },
         {
@@ -623,7 +623,7 @@
           "publishedAt": "2026-12-27T10:35:03Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 28939,
+          "stars": 28941,
           "starsToday": null,
           "topics": [
             "analytics",
@@ -655,7 +655,7 @@
           "publishedAt": "2026-12-25T07:34:31Z",
           "type": "trending",
           "language": "Python",
-          "stars": 19007,
+          "stars": 19008,
           "starsToday": null,
           "topics": [
             "d3",
@@ -671,7 +671,7 @@
             "regl",
             "sparkles"
           ],
-          "forks": 2959,
+          "forks": 2960,
           "openIssues": 742,
           "archived": false,
           "createdAt": "2013-11-21T05:53:08Z",
@@ -687,7 +687,7 @@
           "publishedAt": "2026-12-26T23:45:34Z",
           "type": "trending",
           "language": "Rust",
-          "stars": 12187,
+          "stars": 12197,
           "starsToday": null,
           "topics": [
             "analytics",
@@ -703,7 +703,7 @@
             "jupyter",
             "pivot-table"
           ],
-          "forks": 1416,
+          "forks": 1419,
           "openIssues": 29,
           "archived": false,
           "createdAt": "2017-11-02T16:27:54Z",
@@ -719,7 +719,7 @@
           "publishedAt": "2026-12-24T17:53:21Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 7233,
+          "stars": 7235,
           "starsToday": null,
           "topics": [
             "analytics",
@@ -751,7 +751,7 @@
           "publishedAt": "2026-12-04T07:36:29Z",
           "type": "trending",
           "language": "Python",
-          "stars": 5746,
+          "stars": 5745,
           "starsToday": null,
           "topics": [
             "rtdetr",
@@ -773,7 +773,7 @@
           "publishedAt": "2026-12-26T10:10:02Z",
           "type": "trending",
           "language": "Python",
-          "stars": 3771,
+          "stars": 3782,
           "starsToday": null,
           "topics": [
             "coral",
@@ -813,7 +813,7 @@
             "spring",
             "spring-boot"
           ],
-          "forks": 41979,
+          "forks": 41980,
           "openIssues": 532,
           "archived": false,
           "createdAt": "2012-10-19T15:02:57Z",
@@ -829,7 +829,7 @@
           "publishedAt": "2026-12-27T16:45:26Z",
           "type": "trending",
           "language": "Java",
-          "stars": 41183,
+          "stars": 41189,
           "starsToday": null,
           "topics": [
             "flowable",
@@ -842,7 +842,7 @@
             "vue"
           ],
           "forks": 8791,
-          "openIssues": 5,
+          "openIssues": 6,
           "archived": false,
           "createdAt": "2021-01-24T03:18:25Z",
           "pushedAt": "2026-12-27T16:45:26Z",
@@ -887,7 +887,7 @@
           "publishedAt": "2026-12-26T09:21:24Z",
           "type": "trending",
           "language": "Java",
-          "stars": 14927,
+          "stars": 14929,
           "starsToday": null,
           "topics": [
             "docx",
@@ -900,8 +900,8 @@
             "pdf",
             "word"
           ],
-          "forks": 3350,
-          "openIssues": 20,
+          "forks": 3349,
+          "openIssues": 21,
           "archived": false,
           "createdAt": "2017-12-12T11:41:08Z",
           "pushedAt": "2026-12-26T09:21:24Z",
@@ -916,7 +916,7 @@
           "publishedAt": "2026-12-26T03:12:45Z",
           "type": "trending",
           "language": "Java",
-          "stars": 13570,
+          "stars": 13572,
           "starsToday": null,
           "topics": [
             "agentic-ai",
@@ -932,8 +932,8 @@
             "langchain",
             "llm"
           ],
-          "forks": 2792,
-          "openIssues": 1418,
+          "forks": 2794,
+          "openIssues": 1422,
           "archived": false,
           "createdAt": "2023-06-20T15:30:29Z",
           "pushedAt": "2026-12-26T03:12:45Z",
@@ -945,10 +945,10 @@
           "url": "https://github.com/dgtlmoon/changedetection.io",
           "source": "dgtlmoon/changedetection.io",
           "summary": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
-          "publishedAt": "2026-12-26T14:07:56Z",
+          "publishedAt": "2026-12-28T03:25:42Z",
           "type": "trending",
           "language": "Python",
-          "stars": 36696,
+          "stars": 36702,
           "starsToday": null,
           "topics": [
             "back-in-stock",
@@ -965,11 +965,11 @@
             "website-change-detection"
           ],
           "forks": 2372,
-          "openIssues": 393,
+          "openIssues": 394,
           "archived": false,
           "createdAt": "2021-01-27T16:03:30Z",
-          "pushedAt": "2026-12-26T14:07:56Z",
-          "sizeKb": 173042,
+          "pushedAt": "2026-12-28T03:25:42Z",
+          "sizeKb": 173044,
           "direction": "跨境电商与爬虫运营"
         },
         {
@@ -980,7 +980,7 @@
           "publishedAt": "2026-12-20T09:03:12Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 22689,
+          "stars": 22691,
           "starsToday": null,
           "topics": [
             "coderabbit",
@@ -1006,7 +1006,7 @@
           "publishedAt": "2026-12-21T11:51:59Z",
           "type": "trending",
           "language": "PHP",
-          "stars": 1862,
+          "stars": 1864,
           "starsToday": null,
           "topics": [
             "open-source",
@@ -1032,7 +1032,7 @@
           "publishedAt": "2026-12-27T07:26:13Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 1325,
+          "stars": 1354,
           "starsToday": null,
           "topics": [
             "ai",
@@ -1048,7 +1048,7 @@
             "cursor",
             "gemini"
           ],
-          "forks": 152,
+          "forks": 157,
           "openIssues": 11,
           "archived": false,
           "createdAt": "2026-12-16T14:46:24Z",
@@ -1090,10 +1090,10 @@
           "url": "https://github.com/n8n-io/n8n",
           "source": "n8n-io/n8n",
           "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "publishedAt": "2026-12-27T20:45:46Z",
+          "publishedAt": "2026-12-28T07:33:20Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 215746,
+          "stars": 215789,
           "starsToday": null,
           "topics": [
             "ai",
@@ -1109,12 +1109,12 @@
             "low-code-platform",
             "mcp"
           ],
-          "forks": 62013,
-          "openIssues": 1215,
+          "forks": 62017,
+          "openIssues": 1234,
           "archived": false,
           "createdAt": "2019-06-22T09:24:21Z",
-          "pushedAt": "2026-12-27T20:45:46Z",
-          "sizeKb": 1077194,
+          "pushedAt": "2026-12-28T07:33:20Z",
+          "sizeKb": 1077974,
           "direction": "自动化与效率工具"
         },
         {
@@ -1122,10 +1122,10 @@
           "url": "https://github.com/CherryHQ/cherry-studio",
           "source": "CherryHQ/cherry-studio",
           "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-          "publishedAt": "2026-12-27T21:09:42Z",
+          "publishedAt": "2026-12-28T07:23:04Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 54860,
+          "stars": 54877,
           "starsToday": null,
           "topics": [
             "agent-skills",
@@ -1141,12 +1141,12 @@
             "mcp",
             "mcp-client"
           ],
-          "forks": 5471,
-          "openIssues": 4134,
+          "forks": 5472,
+          "openIssues": 4128,
           "archived": false,
           "createdAt": "2024-05-24T01:56:26Z",
-          "pushedAt": "2026-12-27T21:09:42Z",
-          "sizeKb": 1209965,
+          "pushedAt": "2026-12-28T07:23:04Z",
+          "sizeKb": 1216544,
           "direction": "自动化与效率工具"
         },
         {
@@ -1154,10 +1154,10 @@
           "url": "https://github.com/apache/airflow",
           "source": "apache/airflow",
           "summary": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-          "publishedAt": "2026-12-27T20:58:58Z",
+          "publishedAt": "2026-12-28T06:59:05Z",
           "type": "trending",
           "language": "Python",
-          "stars": 48099,
+          "stars": 48108,
           "starsToday": null,
           "topics": [
             "airflow",
@@ -1173,12 +1173,12 @@
             "elt",
             "etl"
           ],
-          "forks": 18780,
-          "openIssues": 2537,
+          "forks": 18781,
+          "openIssues": 2546,
           "archived": false,
           "createdAt": "2015-04-13T18:04:58Z",
-          "pushedAt": "2026-12-27T20:58:58Z",
-          "sizeKb": 883614,
+          "pushedAt": "2026-12-28T06:59:05Z",
+          "sizeKb": 885742,
           "direction": "自动化与效率工具"
         },
         {
@@ -1186,10 +1186,10 @@
           "url": "https://github.com/kestra-io/kestra",
           "source": "kestra-io/kestra",
           "summary": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
-          "publishedAt": "2026-12-27T05:25:33Z",
+          "publishedAt": "2026-12-28T05:31:43Z",
           "type": "trending",
           "language": "Java",
-          "stars": 30624,
+          "stars": 30622,
           "starsToday": null,
           "topics": [
             "ai-agents",
@@ -1205,12 +1205,12 @@
             "infra-automation",
             "infra-ops"
           ],
-          "forks": 3547,
-          "openIssues": 640,
+          "forks": 3549,
+          "openIssues": 641,
           "archived": false,
           "createdAt": "2019-08-24T13:56:15Z",
-          "pushedAt": "2026-12-27T05:25:33Z",
-          "sizeKb": 173288,
+          "pushedAt": "2026-12-28T05:31:43Z",
+          "sizeKb": 173797,
           "direction": "自动化与效率工具"
         },
         {
@@ -1218,10 +1218,10 @@
           "url": "https://github.com/simstudioai/sim",
           "source": "simstudioai/sim",
           "summary": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
-          "publishedAt": "2026-12-27T09:19:27Z",
+          "publishedAt": "2026-12-28T06:43:48Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 30383,
+          "stars": 30385,
           "starsToday": null,
           "topics": [
             "agent-workflow",
@@ -1237,12 +1237,12 @@
             "gemini",
             "mcp"
           ],
-          "forks": 3967,
-          "openIssues": 374,
+          "forks": 3968,
+          "openIssues": 376,
           "archived": false,
           "createdAt": "2025-01-05T22:47:49Z",
-          "pushedAt": "2026-12-27T09:19:27Z",
-          "sizeKb": 896830,
+          "pushedAt": "2026-12-28T06:43:48Z",
+          "sizeKb": 897262,
           "direction": "自动化与效率工具"
         },
         {
@@ -1250,10 +1250,10 @@
           "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
           "source": "Ebony-Vinyl/dsh-our-free-model",
           "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-          "publishedAt": "2026-12-27T08:31:15Z",
+          "publishedAt": "2026-12-28T07:05:08Z",
           "type": "trending",
           "language": "JavaScript",
-          "stars": 102417,
+          "stars": 102526,
           "starsToday": null,
           "topics": [
             "ai-agents",
@@ -1269,12 +1269,12 @@
             "local-ai",
             "local-studio"
           ],
-          "forks": 3010,
-          "openIssues": 29,
+          "forks": 3015,
+          "openIssues": 31,
           "archived": false,
           "createdAt": "2026-09-24T16:17:19Z",
-          "pushedAt": "2026-12-27T08:31:15Z",
-          "sizeKb": 405899,
+          "pushedAt": "2026-12-28T07:05:08Z",
+          "sizeKb": 407864,
           "direction": null
         },
         {
@@ -1282,10 +1282,10 @@
           "url": "https://github.com/storytold/photocraft",
           "source": "storytold/photocraft",
           "summary": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-          "publishedAt": "2026-12-27T21:08:05Z",
+          "publishedAt": "2026-12-28T07:10:51Z",
           "type": "trending",
           "language": "Rust",
-          "stars": 86308,
+          "stars": 86394,
           "starsToday": null,
           "topics": [
             "art",
@@ -1296,12 +1296,12 @@
             "photo-editing",
             "rust"
           ],
-          "forks": 14881,
-          "openIssues": 9376,
+          "forks": 14882,
+          "openIssues": 9191,
           "archived": false,
           "createdAt": "2026-09-30T13:37:48Z",
-          "pushedAt": "2026-12-27T21:08:05Z",
-          "sizeKb": 380640,
+          "pushedAt": "2026-12-28T07:10:51Z",
+          "sizeKb": 389016,
           "direction": null
         },
         {
@@ -1312,7 +1312,7 @@
           "publishedAt": "2026-12-27T16:51:08Z",
           "type": "trending",
           "language": "Dart",
-          "stars": 81695,
+          "stars": 82374,
           "starsToday": null,
           "topics": [
             "ai-agent",
@@ -1327,8 +1327,8 @@
             "flutter",
             "llm"
           ],
-          "forks": 3401,
-          "openIssues": 2186,
+          "forks": 3423,
+          "openIssues": 2197,
           "archived": false,
           "createdAt": "2026-10-25T08:09:52Z",
           "pushedAt": "2026-12-27T16:51:08Z",
@@ -1343,10 +1343,10 @@
           "publishedAt": "2026-12-26T06:58:44Z",
           "type": "trending",
           "language": "HTML",
-          "stars": 80249,
+          "stars": 80280,
           "starsToday": null,
           "topics": [],
-          "forks": 7113,
+          "forks": 7118,
           "openIssues": 15,
           "archived": false,
           "createdAt": "2026-09-07T01:53:36Z",
@@ -1362,11 +1362,11 @@
           "publishedAt": "2026-12-25T19:01:56Z",
           "type": "trending",
           "language": "C++",
-          "stars": 70310,
+          "stars": 70536,
           "starsToday": null,
           "topics": [],
-          "forks": 7895,
-          "openIssues": 2521,
+          "forks": 7920,
+          "openIssues": 2561,
           "archived": false,
           "createdAt": "2026-09-24T16:40:20Z",
           "pushedAt": "2026-12-25T19:01:56Z",
@@ -1381,7 +1381,7 @@
           "publishedAt": "2026-12-27T17:05:07Z",
           "type": "trending",
           "language": "Python",
-          "stars": 67064,
+          "stars": 67151,
           "starsToday": null,
           "topics": [
             "adb",
@@ -1397,8 +1397,8 @@
             "launcher",
             "privacy"
           ],
-          "forks": 8978,
-          "openIssues": 139,
+          "forks": 8994,
+          "openIssues": 156,
           "archived": false,
           "createdAt": "2026-10-17T08:12:35Z",
           "pushedAt": "2026-12-27T17:05:07Z",
@@ -1432,13 +1432,13 @@
           "stars": null
         },
         {
-          "title": "ultralytics/ultralytics 发布 v8.4.263 - Ultralytics 8.4.263: Speed up UltralyticsTracker and integrated inference/tracking pipeline (#28010)",
-          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.263",
+          "title": "ultralytics/ultralytics 发布 v8.4.264 - Ultralytics 8.4.264: Improve UltralyticsTracker accuracy and speed across agile motion and camera motion (#28052)",
+          "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.264",
           "source": "ultralytics/ultralytics",
-          "summary": "🌟 Summary v8.4.263 makes tracking and inference faster while preserving tracking accuracy, alongside fixes for hardware support, segmentation training, and common data handling issues. 🚀 📊 Key Chan",
-          "publishedAt": "2026-12-27T14:51:30Z",
+          "summary": "🌟 Summary Ultralytics 8.4.264 improves object tracking under fast motion, camera movement, and occlusion, while adding practical export, prediction, and data handling fixes. 🚀 📊 Key Changes More ro",
+          "publishedAt": "2026-12-28T04:09:07Z",
           "type": "release",
-          "tag": "v8.4.263",
+          "tag": "v8.4.264",
           "stars": null
         },
         {
@@ -1478,6 +1478,16 @@
       "name": "行业动态",
       "items": [
         {
+          "title": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
+          "url": "https://github.com/obscreen/obscreen",
+          "source": "github.com",
+          "summary": "Hello HN, I&#x27;m the developper of Obscreen. It let you turn TVs and monitors into screens you manage from a browser. You can upload images, videos or web pages, make playlists and schedule them. Each screen run a native player but also can just open a web page. Much work during this month and a massive rewrite of the server in rust. Client application (aka Player) is available on many platforms: Android, Android TV, iOS, Apple TV, Amazon Fire TV, Windows, Linux, MacOS, Roku, Samsung Tizen and LG WebOS. Github repo has the releases, the compose file and the pi installer, not the source code. But, I&#x27;m really thinking about turning this into a fully open-source project. What do you think about it? Self-hosted &quot;solo edition&quot; is free for one screen (and another if you write a review, whatever it is good or bad). If you have some devices gathering dust and would like to put them to use by displaying content, maybe it&#x27;s worth a try! I would like feedback on the install process and on running it on various hardware. Thanks!",
+          "publishedAt": "2026-12-28T02:18:14Z",
+          "type": "news",
+          "stars": null,
+          "points": 5
+        },
+        {
           "title": "WhoSpoke – Open-source macOS meeting recorder with local voiceprints",
           "url": "https://github.com/toxic-johann/whospoke",
           "source": "github.com",
@@ -1515,7 +1525,7 @@
           "publishedAt": "2026-12-27T15:20:10Z",
           "type": "news",
           "stars": null,
-          "points": 1
+          "points": 2
         },
         {
           "title": "Make Me a Hanzi Free, open-source Chinese character data",
@@ -1525,7 +1535,7 @@
           "publishedAt": "2026-12-27T15:18:37Z",
           "type": "news",
           "stars": null,
-          "points": 2
+          "points": 3
         },
         {
           "title": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
@@ -1543,16 +1553,6 @@
           "source": "github.com",
           "summary": "",
           "publishedAt": "2026-12-27T12:39:59Z",
-          "type": "news",
-          "stars": null,
-          "points": 2
-        },
-        {
-          "title": "Show HN: Orso – open-source Mac app that turns a GitHub repo to an CMS with AI",
-          "url": "https://projectorso.cc/",
-          "source": "projectorso.cc",
-          "summary": "",
-          "publishedAt": "2026-12-27T12:38:42Z",
           "type": "news",
           "stars": null,
           "points": 2
@@ -1631,7 +1631,7 @@
           "publishedAt": "2026-12-27T10:01:40Z",
           "type": "tips",
           "language": "Python",
-          "stars": 342877,
+          "stars": 342975,
           "starsToday": null,
           "topics": [
             "awesome",
@@ -1641,7 +1641,7 @@
             "python-libraries",
             "python-tools"
           ],
-          "forks": 29284,
+          "forks": 29283,
           "openIssues": 26,
           "archived": false,
           "createdAt": "2014-06-27T21:00:06Z",
@@ -1655,10 +1655,10 @@
           "url": "https://github.com/521xueweihan/HelloGitHub",
           "source": "521xueweihan/HelloGitHub",
           "summary": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-          "publishedAt": "2026-11-27T12:50:49Z",
+          "publishedAt": "2026-12-28T00:13:20Z",
           "type": "tips",
           "language": "Python",
-          "stars": 198790,
+          "stars": 198918,
           "starsToday": null,
           "topics": [
             "awesome",
@@ -1666,12 +1666,12 @@
             "hellogithub",
             "python"
           ],
-          "forks": 13630,
-          "openIssues": 2325,
+          "forks": 13632,
+          "openIssues": 2349,
           "archived": false,
           "createdAt": "2016-05-04T06:24:11Z",
-          "pushedAt": "2026-11-27T12:50:49Z",
-          "sizeKb": 12839,
+          "pushedAt": "2026-12-28T00:13:20Z",
+          "sizeKb": 12523,
           "direction": null,
           "tag": "清单/教程"
         },
@@ -1680,10 +1680,10 @@
           "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
           "source": "serhii-londar/open-source-mac-os-apps",
           "summary": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-          "publishedAt": "2026-12-27T13:32:46Z",
+          "publishedAt": "2026-12-28T06:28:18Z",
           "type": "tips",
           "language": "JavaScript",
-          "stars": 52652,
+          "stars": 52664,
           "starsToday": null,
           "topics": [
             "applications",
@@ -1699,12 +1699,12 @@
             "macos-application",
             "macosx"
           ],
-          "forks": 4003,
-          "openIssues": 365,
+          "forks": 4021,
+          "openIssues": 380,
           "archived": false,
           "createdAt": "2017-11-03T02:35:33Z",
-          "pushedAt": "2026-12-27T13:32:46Z",
-          "sizeKb": 31573,
+          "pushedAt": "2026-12-28T06:28:18Z",
+          "sizeKb": 30577,
           "direction": null,
           "tag": "清单/教程"
         },
@@ -1716,7 +1716,7 @@
           "publishedAt": "2026-09-26T00:44:47Z",
           "type": "tips",
           "language": null,
-          "stars": 38204,
+          "stars": 38206,
           "starsToday": null,
           "topics": [
             "artificial-intelligence",
@@ -1732,8 +1732,8 @@
             "nlp",
             "nlp-projects"
           ],
-          "forks": 7566,
-          "openIssues": 72,
+          "forks": 7567,
+          "openIssues": 73,
           "archived": false,
           "createdAt": "2021-01-02T12:08:37Z",
           "pushedAt": "2026-09-26T00:44:47Z",
@@ -1749,7 +1749,7 @@
           "publishedAt": "2026-12-05T18:29:00Z",
           "type": "tips",
           "language": null,
-          "stars": 31514,
+          "stars": 31519,
           "starsToday": null,
           "topics": [
             "agent",
@@ -1765,8 +1765,8 @@
             "gpt-engineer",
             "openai"
           ],
-          "forks": 4273,
-          "openIssues": 1743,
+          "forks": 4278,
+          "openIssues": 1745,
           "archived": false,
           "createdAt": "2023-06-19T00:20:06Z",
           "pushedAt": "2026-12-05T18:29:00Z",
@@ -1812,10 +1812,10 @@
           "url": "https://github.com/ultralytics/ultralytics",
           "source": "ultralytics/ultralytics",
           "summary": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
-          "publishedAt": "2026-12-27T19:12:27Z",
+          "publishedAt": "2026-12-28T06:47:02Z",
           "type": "trending",
           "language": "Python",
-          "stars": 64573,
+          "stars": 64585,
           "starsToday": null,
           "topics": [
             "computer-vision",
@@ -1831,12 +1831,12 @@
             "rotated-object-detection",
             "segment-anything"
           ],
-          "forks": 12161,
-          "openIssues": 56,
+          "forks": 12165,
+          "openIssues": 40,
           "archived": false,
           "createdAt": "2022-09-11T16:39:45Z",
-          "pushedAt": "2026-12-27T19:12:27Z",
-          "sizeKb": 74029,
+          "pushedAt": "2026-12-28T06:47:02Z",
+          "sizeKb": 74400,
           "direction": "机器学习与计算机视觉",
           "tag": "清单/教程"
         },
@@ -1848,7 +1848,7 @@
           "publishedAt": "2026-12-27T14:00:58Z",
           "type": "trending",
           "language": "Python",
-          "stars": 58399,
+          "stars": 58401,
           "starsToday": null,
           "topics": [
             "computer-vision",
@@ -1865,7 +1865,7 @@
             "tensorrt"
           ],
           "forks": 17399,
-          "openIssues": 17,
+          "openIssues": 20,
           "archived": false,
           "createdAt": "2020-05-18T03:45:11Z",
           "pushedAt": "2026-12-27T14:00:58Z",
@@ -1945,7 +1945,7 @@
           "stars": 37292,
           "starsToday": null,
           "topics": [],
-          "forks": 52896,
+          "forks": 52893,
           "openIssues": 14,
           "archived": false,
           "createdAt": "2013-04-29T18:26:36Z",
@@ -1962,7 +1962,7 @@
           "publishedAt": "2026-12-26T04:47:13Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 1386,
+          "stars": 1388,
           "starsToday": null,
           "topics": [
             "ai-pricing",
@@ -1979,7 +1979,7 @@
             "gemini-pro"
           ],
           "forks": 81,
-          "openIssues": 35,
+          "openIssues": 37,
           "archived": false,
           "createdAt": "2026-07-16T06:28:46Z",
           "pushedAt": "2026-12-26T04:47:13Z",
