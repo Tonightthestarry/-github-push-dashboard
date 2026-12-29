@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T07:47:09.746Z",
-  "lastSuccessAt": "2026-12-29T07:47:09.746Z",
+  "generatedAt": "2026-12-29T16:51:20.143Z",
+  "lastSuccessAt": "2026-12-29T16:51:20.143Z",
   "isFallback": false,
   "source": {
     "repo": "Tonightthestarry/-github-push-dashboard",
     "workflow": "GitHub Daily Push",
     "schedule": "0 1,9,17 * * *",
-    "runId": "52475687032",
-    "runUrl": "https://github.com/Tonightthestarry/-github-push-dashboard/actions/runs/52475687032",
+    "runId": "52568113344",
+    "runUrl": "https://github.com/Tonightthestarry/-github-push-dashboard/actions/runs/52568113344",
     "scope": "画像方向 软件测试与质量保障、AI Agent / RAG、大数据 Spark/Hadoop、数据分析与可视化、机器学习与计算机视觉、Java 全栈与后端工程、跨境电商与爬虫运营、自动化与效率工具 + 关注仓库 Releases + arXiv 论文 + 技术资讯",
     "profileDriven": true,
     "directions": [
@@ -55,10 +55,10 @@
           "url": "https://github.com/microsoft/playwright",
           "source": "microsoft/playwright",
           "summary": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
-          "publishedAt": "2026-12-29T05:50:02Z",
+          "publishedAt": "2026-12-29T16:44:14Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 103777,
+          "stars": 103816,
           "starsToday": null,
           "topics": [
             "automation",
@@ -74,12 +74,12 @@
             "test-automation",
             "testing"
           ],
-          "forks": 7359,
-          "openIssues": 43,
+          "forks": 7368,
+          "openIssues": 51,
           "archived": false,
           "createdAt": "2019-11-15T18:32:42Z",
-          "pushedAt": "2026-12-29T05:50:02Z",
-          "sizeKb": 251246,
+          "pushedAt": "2026-12-29T16:44:14Z",
+          "sizeKb": 251358,
           "direction": "软件测试与质量保障"
         },
         {
@@ -87,10 +87,10 @@
           "url": "https://github.com/puppeteer/puppeteer",
           "source": "puppeteer/puppeteer",
           "summary": "JavaScript API for Chrome and Firefox",
-          "publishedAt": "2026-12-28T15:04:05Z",
+          "publishedAt": "2026-12-29T16:17:58Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 96013,
+          "stars": 96012,
           "starsToday": null,
           "topics": [
             "automation",
@@ -103,12 +103,12 @@
             "testing",
             "web"
           ],
-          "forks": 9595,
-          "openIssues": 206,
+          "forks": 9598,
+          "openIssues": 209,
           "archived": false,
           "createdAt": "2017-05-09T22:16:13Z",
-          "pushedAt": "2026-12-28T15:04:05Z",
-          "sizeKb": 1670457,
+          "pushedAt": "2026-12-29T16:17:58Z",
+          "sizeKb": 1670687,
           "direction": "软件测试与质量保障"
         },
         {
@@ -116,10 +116,10 @@
           "url": "https://github.com/cypress-io/cypress",
           "source": "cypress-io/cypress",
           "summary": "Fast, easy and reliable testing for anything that runs in a browser.",
-          "publishedAt": "2026-12-29T01:25:51Z",
+          "publishedAt": "2026-12-29T16:39:10Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 51126,
+          "stars": 51125,
           "starsToday": null,
           "topics": [
             "ai-testing",
@@ -135,11 +135,11 @@
             "javascript",
             "nodejs"
           ],
-          "forks": 3555,
-          "openIssues": 821,
+          "forks": 3556,
+          "openIssues": 823,
           "archived": false,
           "createdAt": "2015-03-04T00:46:28Z",
-          "pushedAt": "2026-12-29T01:25:51Z",
+          "pushedAt": "2026-12-29T16:39:10Z",
           "sizeKb": 609064,
           "direction": "软件测试与质量保障"
         },
@@ -148,10 +148,10 @@
           "url": "https://github.com/usebruno/bruno",
           "source": "usebruno/bruno",
           "summary": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
-          "publishedAt": "2026-12-29T07:02:54Z",
+          "publishedAt": "2026-12-29T14:49:05Z",
           "type": "trending",
           "language": "JavaScript",
-          "stars": 49064,
+          "stars": 49075,
           "starsToday": null,
           "topics": [
             "api-client",
@@ -167,12 +167,12 @@
             "opensource",
             "rest-api"
           ],
-          "forks": 3316,
-          "openIssues": 2063,
+          "forks": 3320,
+          "openIssues": 2070,
           "archived": false,
           "createdAt": "2022-09-27T20:51:45Z",
-          "pushedAt": "2026-12-29T07:02:54Z",
-          "sizeKb": 74171,
+          "pushedAt": "2026-12-29T14:49:05Z",
+          "sizeKb": 74498,
           "direction": "软件测试与质量保障"
         },
         {
@@ -180,10 +180,10 @@
           "url": "https://github.com/babalae/better-genshin-impact",
           "source": "babalae/better-genshin-impact",
           "summary": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact",
-          "publishedAt": "2026-12-28T20:13:45Z",
+          "publishedAt": "2026-12-29T16:18:59Z",
           "type": "trending",
           "language": "C#",
-          "stars": 19316,
+          "stars": 19323,
           "starsToday": null,
           "topics": [
             "auto-play-game",
@@ -193,11 +193,11 @@
             "genshin-impact",
             "yuanshen"
           ],
-          "forks": 1473,
-          "openIssues": 637,
+          "forks": 1474,
+          "openIssues": 636,
           "archived": false,
           "createdAt": "2023-08-27T01:02:45Z",
-          "pushedAt": "2026-12-28T20:13:45Z",
+          "pushedAt": "2026-12-29T16:18:59Z",
           "sizeKb": 383691,
           "direction": "软件测试与质量保障"
         },
@@ -206,10 +206,10 @@
           "url": "https://github.com/dagger/dagger",
           "source": "dagger/dagger",
           "summary": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
-          "publishedAt": "2026-12-28T22:55:02Z",
+          "publishedAt": "2026-12-29T16:38:11Z",
           "type": "trending",
           "language": "Go",
-          "stars": 16877,
+          "stars": 16884,
           "starsToday": null,
           "topics": [
             "agents",
@@ -223,12 +223,12 @@
             "graphql",
             "workflows"
           ],
-          "forks": 991,
-          "openIssues": 374,
+          "forks": 994,
+          "openIssues": 379,
           "archived": false,
           "createdAt": "2019-11-20T01:31:51Z",
-          "pushedAt": "2026-12-28T22:55:02Z",
-          "sizeKb": 326606,
+          "pushedAt": "2026-12-29T16:38:11Z",
+          "sizeKb": 324552,
           "direction": "软件测试与质量保障"
         },
         {
@@ -239,7 +239,7 @@
           "publishedAt": "2026-12-29T00:17:44Z",
           "type": "trending",
           "language": "JavaScript",
-          "stars": 331283,
+          "stars": 331554,
           "starsToday": null,
           "topics": [
             "ai-agents",
@@ -251,8 +251,8 @@
             "mcp",
             "productivity"
           ],
-          "forks": 48207,
-          "openIssues": 310,
+          "forks": 48240,
+          "openIssues": 315,
           "archived": false,
           "createdAt": "2026-01-18T00:51:51Z",
           "pushedAt": "2026-12-29T00:17:44Z",
@@ -264,10 +264,10 @@
           "url": "https://github.com/NousResearch/hermes-agent",
           "source": "NousResearch/hermes-agent",
           "summary": "The agent that grows with you",
-          "publishedAt": "2026-12-29T07:46:55Z",
+          "publishedAt": "2026-12-29T16:29:06Z",
           "type": "trending",
           "language": "Python",
-          "stars": 277073,
+          "stars": 277299,
           "starsToday": null,
           "topics": [
             "ai",
@@ -283,12 +283,12 @@
             "llm",
             "nous-research"
           ],
-          "forks": 63738,
-          "openIssues": 58427,
+          "forks": 63781,
+          "openIssues": 58429,
           "archived": false,
           "createdAt": "2025-07-22T22:22:28Z",
-          "pushedAt": "2026-12-29T07:46:55Z",
-          "sizeKb": 1916756,
+          "pushedAt": "2026-12-29T16:29:06Z",
+          "sizeKb": 1920461,
           "direction": "AI Agent / RAG"
         },
         {
@@ -296,10 +296,10 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "source": "firecrawl/firecrawl",
           "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-          "publishedAt": "2026-12-29T07:44:21Z",
+          "publishedAt": "2026-12-29T14:33:58Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 225169,
+          "stars": 225396,
           "starsToday": null,
           "topics": [
             "ai",
@@ -315,12 +315,12 @@
             "scraper",
             "scraping"
           ],
-          "forks": 11749,
-          "openIssues": 1236,
+          "forks": 11761,
+          "openIssues": 1250,
           "archived": false,
           "createdAt": "2024-04-15T21:02:29Z",
-          "pushedAt": "2026-12-29T07:44:21Z",
-          "sizeKb": 199859,
+          "pushedAt": "2026-12-29T14:33:58Z",
+          "sizeKb": 199843,
           "direction": "AI Agent / RAG"
         },
         {
@@ -331,7 +331,7 @@
           "publishedAt": "2026-12-14T17:44:57Z",
           "type": "trending",
           "language": "JavaScript",
-          "stars": 221415,
+          "stars": 221694,
           "starsToday": null,
           "topics": [
             "agent-skills",
@@ -345,8 +345,8 @@
             "prompt-engineering",
             "yagni"
           ],
-          "forks": 13177,
-          "openIssues": 491,
+          "forks": 13209,
+          "openIssues": 493,
           "archived": false,
           "createdAt": "2026-06-12T00:52:37Z",
           "pushedAt": "2026-12-14T17:44:57Z",
@@ -358,10 +358,10 @@
           "url": "https://github.com/langgenius/dify",
           "source": "langgenius/dify",
           "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-          "publishedAt": "2026-12-29T07:46:40Z",
+          "publishedAt": "2026-12-29T13:49:40Z",
           "type": "trending",
           "language": "Python",
-          "stars": 163908,
+          "stars": 163945,
           "starsToday": null,
           "topics": [
             "agent",
@@ -377,12 +377,12 @@
             "llm",
             "low-code"
           ],
-          "forks": 26036,
-          "openIssues": 1827,
+          "forks": 26054,
+          "openIssues": 1847,
           "archived": false,
           "createdAt": "2023-04-12T07:40:24Z",
-          "pushedAt": "2026-12-29T07:46:40Z",
-          "sizeKb": 871686,
+          "pushedAt": "2026-12-29T13:49:40Z",
+          "sizeKb": 871846,
           "direction": "AI Agent / RAG"
         },
         {
@@ -390,10 +390,10 @@
           "url": "https://github.com/langchain-ai/langchain",
           "source": "langchain-ai/langchain",
           "summary": "The agent engineering platform.",
-          "publishedAt": "2026-12-29T02:04:11Z",
+          "publishedAt": "2026-12-29T08:10:23Z",
           "type": "trending",
           "language": "Python",
-          "stars": 151320,
+          "stars": 151329,
           "starsToday": null,
           "topics": [
             "agents",
@@ -409,12 +409,12 @@
             "langchain",
             "langgraph"
           ],
-          "forks": 25411,
-          "openIssues": 886,
+          "forks": 25420,
+          "openIssues": 891,
           "archived": false,
           "createdAt": "2022-10-17T02:58:36Z",
-          "pushedAt": "2026-12-29T02:04:11Z",
-          "sizeKb": 652795,
+          "pushedAt": "2026-12-29T08:10:23Z",
+          "sizeKb": 652345,
           "direction": "AI Agent / RAG"
         },
         {
@@ -425,7 +425,7 @@
           "publishedAt": "2026-12-27T12:38:53Z",
           "type": "trending",
           "language": "Jupyter Notebook",
-          "stars": 47652,
+          "stars": 47662,
           "starsToday": null,
           "topics": [
             "course",
@@ -437,7 +437,7 @@
             "kestra",
             "spark"
           ],
-          "forks": 9188,
+          "forks": 9190,
           "openIssues": 15,
           "archived": false,
           "createdAt": "2021-10-21T09:32:50Z",
@@ -556,10 +556,10 @@
           "url": "https://github.com/grafana/grafana",
           "source": "grafana/grafana",
           "summary": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-          "publishedAt": "2026-12-29T03:47:11Z",
+          "publishedAt": "2026-12-29T16:44:53Z",
           "type": "trending",
           "language": "Go",
-          "stars": 78635,
+          "stars": 78642,
           "starsToday": null,
           "topics": [
             "alerting",
@@ -575,12 +575,12 @@
             "metrics",
             "monitoring"
           ],
-          "forks": 15133,
-          "openIssues": 3141,
+          "forks": 15134,
+          "openIssues": 3127,
           "archived": false,
           "createdAt": "2013-12-11T15:59:56Z",
-          "pushedAt": "2026-12-29T03:47:11Z",
-          "sizeKb": 2286360,
+          "pushedAt": "2026-12-29T16:44:53Z",
+          "sizeKb": 2286936,
           "direction": "数据分析与可视化"
         },
         {
@@ -588,10 +588,10 @@
           "url": "https://github.com/metabase/metabase",
           "source": "metabase/metabase",
           "summary": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
-          "publishedAt": "2026-12-29T07:44:40Z",
+          "publishedAt": "2026-12-29T16:50:36Z",
           "type": "trending",
           "language": "Clojure",
-          "stars": 51176,
+          "stars": 51185,
           "starsToday": null,
           "topics": [
             "analytics",
@@ -607,12 +607,12 @@
             "metabase",
             "mysql"
           ],
-          "forks": 7183,
-          "openIssues": 4798,
+          "forks": 7184,
+          "openIssues": 4795,
           "archived": false,
           "createdAt": "2015-02-02T19:25:47Z",
-          "pushedAt": "2026-12-29T07:44:40Z",
-          "sizeKb": 2697356,
+          "pushedAt": "2026-12-29T16:50:36Z",
+          "sizeKb": 2698777,
           "direction": "数据分析与可视化"
         },
         {
@@ -623,7 +623,7 @@
           "publishedAt": "2026-12-27T10:35:03Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 28942,
+          "stars": 28943,
           "starsToday": null,
           "topics": [
             "analytics",
@@ -639,8 +639,8 @@
             "mysql",
             "postgresql"
           ],
-          "forks": 4659,
-          "openIssues": 821,
+          "forks": 4660,
+          "openIssues": 822,
           "archived": false,
           "createdAt": "2013-10-28T13:19:39Z",
           "pushedAt": "2026-12-27T10:35:03Z",
@@ -655,7 +655,7 @@
           "publishedAt": "2026-12-28T22:46:57Z",
           "type": "trending",
           "language": "Python",
-          "stars": 19011,
+          "stars": 19014,
           "starsToday": null,
           "topics": [
             "d3",
@@ -671,7 +671,7 @@
             "regl",
             "sparkles"
           ],
-          "forks": 2961,
+          "forks": 2960,
           "openIssues": 745,
           "archived": false,
           "createdAt": "2013-11-21T05:53:08Z",
@@ -687,7 +687,7 @@
           "publishedAt": "2026-12-26T23:45:34Z",
           "type": "trending",
           "language": "Rust",
-          "stars": 12237,
+          "stars": 12249,
           "starsToday": null,
           "topics": [
             "analytics",
@@ -703,7 +703,7 @@
             "jupyter",
             "pivot-table"
           ],
-          "forks": 1424,
+          "forks": 1426,
           "openIssues": 29,
           "archived": false,
           "createdAt": "2017-11-02T16:27:54Z",
@@ -719,7 +719,7 @@
           "publishedAt": "2026-12-24T17:53:21Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 7236,
+          "stars": 7237,
           "starsToday": null,
           "topics": [
             "analytics",
@@ -773,7 +773,7 @@
           "publishedAt": "2026-12-28T21:43:05Z",
           "type": "trending",
           "language": "Python",
-          "stars": 3789,
+          "stars": 3793,
           "starsToday": null,
           "topics": [
             "coral",
@@ -789,7 +789,7 @@
             "motion-detection",
             "network-video-capture"
           ],
-          "forks": 488,
+          "forks": 489,
           "openIssues": 77,
           "archived": false,
           "createdAt": "2020-08-30T15:34:00Z",
@@ -805,7 +805,7 @@
           "publishedAt": "2026-12-25T09:55:19Z",
           "type": "trending",
           "language": "Java",
-          "stars": 82160,
+          "stars": 82162,
           "starsToday": null,
           "topics": [
             "framework",
@@ -813,7 +813,7 @@
             "spring",
             "spring-boot"
           ],
-          "forks": 41979,
+          "forks": 41980,
           "openIssues": 531,
           "archived": false,
           "createdAt": "2012-10-19T15:02:57Z",
@@ -829,7 +829,7 @@
           "publishedAt": "2026-12-29T05:12:44Z",
           "type": "trending",
           "language": "Java",
-          "stars": 41208,
+          "stars": 41216,
           "starsToday": null,
           "topics": [
             "flowable",
@@ -841,7 +841,7 @@
             "springboot",
             "vue"
           ],
-          "forks": 8794,
+          "forks": 8795,
           "openIssues": 7,
           "archived": false,
           "createdAt": "2021-01-24T03:18:25Z",
@@ -857,7 +857,7 @@
           "publishedAt": "2026-12-27T04:12:30Z",
           "type": "trending",
           "language": "Java",
-          "stars": 21874,
+          "stars": 21873,
           "starsToday": null,
           "topics": [
             "admin",
@@ -871,8 +871,8 @@
             "swagger2",
             "vue"
           ],
-          "forks": 7297,
-          "openIssues": 2,
+          "forks": 7296,
+          "openIssues": 3,
           "archived": false,
           "createdAt": "2018-12-14T08:54:24Z",
           "pushedAt": "2026-12-27T04:12:30Z",
@@ -887,7 +887,7 @@
           "publishedAt": "2026-12-26T09:21:24Z",
           "type": "trending",
           "language": "Java",
-          "stars": 14929,
+          "stars": 14930,
           "starsToday": null,
           "topics": [
             "docx",
@@ -913,10 +913,10 @@
           "url": "https://github.com/langchain4j/langchain4j",
           "source": "langchain4j/langchain4j",
           "summary": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
-          "publishedAt": "2026-12-28T21:16:03Z",
+          "publishedAt": "2026-12-29T16:21:06Z",
           "type": "trending",
           "language": "Java",
-          "stars": 13574,
+          "stars": 13577,
           "starsToday": null,
           "topics": [
             "agentic-ai",
@@ -932,12 +932,12 @@
             "langchain",
             "llm"
           ],
-          "forks": 2804,
-          "openIssues": 1476,
+          "forks": 2806,
+          "openIssues": 1506,
           "archived": false,
           "createdAt": "2023-06-20T15:30:29Z",
-          "pushedAt": "2026-12-28T21:16:03Z",
-          "sizeKb": 51123,
+          "pushedAt": "2026-12-29T16:21:06Z",
+          "sizeKb": 51019,
           "direction": "Java 全栈与后端工程"
         },
         {
@@ -948,7 +948,7 @@
           "publishedAt": "2026-12-28T15:04:55Z",
           "type": "trending",
           "language": "Python",
-          "stars": 36732,
+          "stars": 36744,
           "starsToday": null,
           "topics": [
             "back-in-stock",
@@ -965,7 +965,7 @@
             "website-change-detection"
           ],
           "forks": 2377,
-          "openIssues": 394,
+          "openIssues": 395,
           "archived": false,
           "createdAt": "2021-01-27T16:03:30Z",
           "pushedAt": "2026-12-28T15:04:55Z",
@@ -980,7 +980,7 @@
           "publishedAt": "2026-12-20T09:03:12Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 22699,
+          "stars": 22703,
           "starsToday": null,
           "topics": [
             "coderabbit",
@@ -990,7 +990,7 @@
             "stock-market",
             "tailwindcss"
           ],
-          "forks": 2822,
+          "forks": 2825,
           "openIssues": 5,
           "archived": false,
           "createdAt": "2025-09-28T18:16:32Z",
@@ -1016,8 +1016,8 @@
             "self-hosted",
             "shopping"
           ],
-          "forks": 150,
-          "openIssues": 94,
+          "forks": 152,
+          "openIssues": 96,
           "archived": false,
           "createdAt": "2025-02-09T23:49:51Z",
           "pushedAt": "2026-12-21T11:51:59Z",
@@ -1029,10 +1029,10 @@
           "url": "https://github.com/xuliang2024/lowb",
           "source": "xuliang2024/lowb",
           "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-          "publishedAt": "2026-12-28T08:22:37Z",
+          "publishedAt": "2026-12-29T08:29:14Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 1420,
+          "stars": 1453,
           "starsToday": null,
           "topics": [
             "ai",
@@ -1048,12 +1048,12 @@
             "cursor",
             "gemini"
           ],
-          "forks": 167,
-          "openIssues": 5,
+          "forks": 171,
+          "openIssues": 3,
           "archived": false,
           "createdAt": "2026-12-16T14:46:24Z",
-          "pushedAt": "2026-12-28T08:22:37Z",
-          "sizeKb": 1259,
+          "pushedAt": "2026-12-29T08:29:14Z",
+          "sizeKb": 1267,
           "direction": "跨境电商与爬虫运营"
         },
         {
@@ -1090,10 +1090,10 @@
           "url": "https://github.com/n8n-io/n8n",
           "source": "n8n-io/n8n",
           "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "publishedAt": "2026-12-29T06:13:03Z",
+          "publishedAt": "2026-12-29T16:51:16Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 215900,
+          "stars": 215954,
           "starsToday": null,
           "topics": [
             "ai",
@@ -1109,12 +1109,12 @@
             "low-code-platform",
             "mcp"
           ],
-          "forks": 62037,
-          "openIssues": 1244,
+          "forks": 62047,
+          "openIssues": 1208,
           "archived": false,
           "createdAt": "2019-06-22T09:24:21Z",
-          "pushedAt": "2026-12-29T06:13:03Z",
-          "sizeKb": 1073484,
+          "pushedAt": "2026-12-29T16:51:16Z",
+          "sizeKb": 1083735,
           "direction": "自动化与效率工具"
         },
         {
@@ -1122,10 +1122,10 @@
           "url": "https://github.com/CherryHQ/cherry-studio",
           "source": "CherryHQ/cherry-studio",
           "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-          "publishedAt": "2026-12-29T07:39:27Z",
+          "publishedAt": "2026-12-29T16:49:23Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 54923,
+          "stars": 54947,
           "starsToday": null,
           "topics": [
             "agent-skills",
@@ -1141,12 +1141,12 @@
             "mcp",
             "mcp-client"
           ],
-          "forks": 5489,
-          "openIssues": 4214,
+          "forks": 5496,
+          "openIssues": 4283,
           "archived": false,
           "createdAt": "2024-05-24T01:56:26Z",
-          "pushedAt": "2026-12-29T07:39:27Z",
-          "sizeKb": 1227502,
+          "pushedAt": "2026-12-29T16:49:23Z",
+          "sizeKb": 1239653,
           "direction": "自动化与效率工具"
         },
         {
@@ -1154,7 +1154,7 @@
           "url": "https://github.com/apache/airflow",
           "source": "apache/airflow",
           "summary": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-          "publishedAt": "2026-12-29T07:30:10Z",
+          "publishedAt": "2026-12-29T16:51:20Z",
           "type": "trending",
           "language": "Python",
           "stars": 48114,
@@ -1173,12 +1173,12 @@
             "elt",
             "etl"
           ],
-          "forks": 18804,
-          "openIssues": 2592,
+          "forks": 18814,
+          "openIssues": 2593,
           "archived": false,
           "createdAt": "2015-04-13T18:04:58Z",
-          "pushedAt": "2026-12-29T07:30:10Z",
-          "sizeKb": 885089,
+          "pushedAt": "2026-12-29T16:51:20Z",
+          "sizeKb": 886957,
           "direction": "自动化与效率工具"
         },
         {
@@ -1186,10 +1186,10 @@
           "url": "https://github.com/kestra-io/kestra",
           "source": "kestra-io/kestra",
           "summary": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
-          "publishedAt": "2026-12-29T06:41:13Z",
+          "publishedAt": "2026-12-29T16:46:48Z",
           "type": "trending",
           "language": "Java",
-          "stars": 30625,
+          "stars": 30627,
           "starsToday": null,
           "topics": [
             "ai-agents",
@@ -1205,12 +1205,12 @@
             "infra-automation",
             "infra-ops"
           ],
-          "forks": 3550,
-          "openIssues": 631,
+          "forks": 3551,
+          "openIssues": 626,
           "archived": false,
           "createdAt": "2019-08-24T13:56:15Z",
-          "pushedAt": "2026-12-29T06:41:13Z",
-          "sizeKb": 173556,
+          "pushedAt": "2026-12-29T16:46:48Z",
+          "sizeKb": 174658,
           "direction": "自动化与效率工具"
         },
         {
@@ -1218,10 +1218,10 @@
           "url": "https://github.com/simstudioai/sim",
           "source": "simstudioai/sim",
           "summary": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
-          "publishedAt": "2026-12-29T00:54:29Z",
+          "publishedAt": "2026-12-29T10:28:30Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 30390,
+          "stars": 30393,
           "starsToday": null,
           "topics": [
             "agent-workflow",
@@ -1238,11 +1238,11 @@
             "mcp"
           ],
           "forks": 3968,
-          "openIssues": 380,
+          "openIssues": 381,
           "archived": false,
           "createdAt": "2025-01-05T22:47:49Z",
-          "pushedAt": "2026-12-29T00:54:29Z",
-          "sizeKb": 899954,
+          "pushedAt": "2026-12-29T10:28:30Z",
+          "sizeKb": 899942,
           "direction": "自动化与效率工具"
         },
         {
@@ -1250,10 +1250,10 @@
           "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
           "source": "Ebony-Vinyl/dsh-our-free-model",
           "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-          "publishedAt": "2026-12-28T14:49:50Z",
+          "publishedAt": "2026-12-29T15:31:24Z",
           "type": "trending",
           "language": "JavaScript",
-          "stars": 102774,
+          "stars": 102957,
           "starsToday": null,
           "topics": [
             "ai-agents",
@@ -1269,12 +1269,12 @@
             "local-ai",
             "local-studio"
           ],
-          "forks": 3025,
-          "openIssues": 36,
+          "forks": 3030,
+          "openIssues": 37,
           "archived": false,
           "createdAt": "2026-09-24T16:17:19Z",
-          "pushedAt": "2026-12-28T14:49:50Z",
-          "sizeKb": 404966,
+          "pushedAt": "2026-12-29T15:31:24Z",
+          "sizeKb": 408862,
           "direction": null
         },
         {
@@ -1282,10 +1282,10 @@
           "url": "https://github.com/storytold/photocraft",
           "source": "storytold/photocraft",
           "summary": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-          "publishedAt": "2026-12-29T07:37:10Z",
+          "publishedAt": "2026-12-29T16:39:00Z",
           "type": "trending",
           "language": "Rust",
-          "stars": 86630,
+          "stars": 86723,
           "starsToday": null,
           "topics": [
             "art",
@@ -1296,12 +1296,12 @@
             "photo-editing",
             "rust"
           ],
-          "forks": 14897,
-          "openIssues": 8934,
+          "forks": 14904,
+          "openIssues": 8992,
           "archived": false,
           "createdAt": "2026-09-30T13:37:48Z",
-          "pushedAt": "2026-12-29T07:37:10Z",
-          "sizeKb": 393606,
+          "pushedAt": "2026-12-29T16:39:00Z",
+          "sizeKb": 393616,
           "direction": null
         },
         {
@@ -1309,10 +1309,10 @@
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
           "source": "ccch1mneyyy/dsh-Go",
           "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-          "publishedAt": "2026-12-29T07:47:21Z",
+          "publishedAt": "2026-12-29T16:24:56Z",
           "type": "trending",
           "language": "Dart",
-          "stars": 83900,
+          "stars": 84543,
           "starsToday": null,
           "topics": [
             "ai-agent",
@@ -1327,12 +1327,12 @@
             "flutter",
             "llm"
           ],
-          "forks": 3486,
-          "openIssues": 2226,
+          "forks": 3499,
+          "openIssues": 2240,
           "archived": false,
           "createdAt": "2026-10-25T08:09:52Z",
-          "pushedAt": "2026-12-29T07:47:21Z",
-          "sizeKb": 1315459,
+          "pushedAt": "2026-12-29T16:24:56Z",
+          "sizeKb": 1355828,
           "direction": null
         },
         {
@@ -1340,18 +1340,18 @@
           "url": "https://github.com/eternity4719/HowToLiveBetter",
           "source": "eternity4719/HowToLiveBetter",
           "summary": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
-          "publishedAt": "2026-12-26T06:58:44Z",
+          "publishedAt": "2026-12-29T12:21:27Z",
           "type": "trending",
           "language": "HTML",
-          "stars": 80365,
+          "stars": 80406,
           "starsToday": null,
           "topics": [],
-          "forks": 7128,
-          "openIssues": 15,
+          "forks": 7134,
+          "openIssues": 14,
           "archived": false,
           "createdAt": "2026-09-07T01:53:36Z",
-          "pushedAt": "2026-12-26T06:58:44Z",
-          "sizeKb": 24496,
+          "pushedAt": "2026-12-29T12:21:27Z",
+          "sizeKb": 24100,
           "direction": null
         },
         {
@@ -1359,18 +1359,18 @@
           "url": "https://github.com/Niko1221/Strata",
           "source": "Niko1221/Strata",
           "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-          "publishedAt": "2026-12-25T19:01:56Z",
+          "publishedAt": "2026-12-29T10:31:59Z",
           "type": "trending",
           "language": "C++",
-          "stars": 71098,
+          "stars": 71341,
           "starsToday": null,
           "topics": [],
-          "forks": 7980,
-          "openIssues": 2689,
+          "forks": 8002,
+          "openIssues": 2449,
           "archived": false,
           "createdAt": "2026-09-24T16:40:20Z",
-          "pushedAt": "2026-12-25T19:01:56Z",
-          "sizeKb": 206985,
+          "pushedAt": "2026-12-29T10:31:59Z",
+          "sizeKb": 229361,
           "direction": null
         },
         {
@@ -1378,10 +1378,10 @@
           "url": "https://github.com/Gathin23/cleanyourtv",
           "source": "Gathin23/cleanyourtv",
           "summary": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-          "publishedAt": "2026-12-27T17:05:07Z",
+          "publishedAt": "2026-12-29T14:22:15Z",
           "type": "trending",
           "language": "Python",
-          "stars": 67386,
+          "stars": 67477,
           "starsToday": null,
           "topics": [
             "adb",
@@ -1397,12 +1397,12 @@
             "launcher",
             "privacy"
           ],
-          "forks": 9029,
-          "openIssues": 180,
+          "forks": 9041,
+          "openIssues": 130,
           "archived": false,
           "createdAt": "2026-10-17T08:12:35Z",
-          "pushedAt": "2026-12-27T17:05:07Z",
-          "sizeKb": 119521,
+          "pushedAt": "2026-12-29T14:22:15Z",
+          "sizeKb": 120390,
           "direction": null
         }
       ]
@@ -1478,84 +1478,84 @@
       "name": "行业动态",
       "items": [
         {
-          "title": "Show HN: Orbitscale – Run multiple AOFs on your infra before the attackers do",
-          "url": "https://github.com/orbitscale-oss/orbitscale",
+          "title": "Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)",
+          "url": "https://github.com/moglearn/pronunciada",
           "source": "github.com",
-          "summary": "Hello HN! I have been working on this for the past month and decided to release it today. The current state of non-stop hacks is unfortunate and the amount of data breaches are at all time high. A lot of the recent compromises have been attributed to so-called AOFs (agentic offensive frameworks). These AOFs&#x27;s effectiveness depends entirely on how you use them but it&#x27;s no secret they are effective at hunting down something you might have forgotten about or left open and never accounted for. Essentially, orbitscale helps you run these frameworks on your assets 24&#x2F;7 and since it&#x27;s open source, the attackers are spraying the entire internet with it (hence, the uptick in breaches). This is mainly meant for people who are small-scale i.e. indie devs, early-stage startups, homelabbers, etc. I would appreciate any feedback. Thanks.",
-          "publishedAt": "2026-12-29T06:00:12Z",
+          "summary": "Pronunciada is an open source, offline pronunciation scoring model that runs on CPU in 31 MB. We just pushed 2.0 and it&#x27;s probably finally ready to share here! You can try it in your browser at https:&#x2F;&#x2F;pronunciada.dev&#x2F; (runs locally in WebAssembly, no audio gets uploaded). We originally started building this for Moglearn because we didn&#x27;t want to pay Azure or Chivox per request or send user recordings to a cloud API just to grade a sentence. Existing open source models were either way too big or too slow on CPU, so we kept stripping things down to see how small we could get it without killing accuracy. The core weights are 31 MB: our 10 MB forced aligner (Ciada), a 20 MB scoring model built from the later layers of ZIPA, and tiny adapters for each language. On an M3 Pro CPU it runs in about 34 ms per sentence (97x real time, or 327x batched), and an earlier build ran in 84 ms on an iPhone 17 Pro Max. No GPU needed. Total size on disk is 114 MB with all 35 languages and dictionaries bundled. Works in Python (pip install pronunciada), C&#x2F;C++, WASM&#x2F;Node, Docker, and Pipecat. 10 languages have their own dictionaries and models right now (EN, ZH, JA, ES, FR, DE, IT, PT-BR, RU, KO) with checks for things like Mandarin tones, word stress, and Japanese vowel length. The other 25 run off spelling rules. In our tests against Azure, Chivox, OpenPronounce, TonePerfect, and Lingolix, it won 119 out of 163 paired comparisons with 0 losses (44 ties), and beat Azure on all 10 core languages when we swapped a single sound in the transcript. Worth mentioning that we trained on other splits of speechocean762 and OMPAL, so it has seen those raters before while the commercial APIs ran cold. Code is Apache 2.0 (ZIPA base is CC BY 4.0, and the IT&#x2F;PT&#x2F;RU Wiktionary dictionaries are CC BY-SA). If you give the demo a try and manage to break it or get a weird score on your accent, let us know. Happy to answer questions!",
+          "publishedAt": "2026-12-29T16:23:10Z",
           "type": "news",
           "stars": null,
-          "points": 1
+          "points": 2
         },
         {
-          "title": "UnSynapsed – An offline, open-source alternative to Razer Synapse",
-          "url": "https://github.com/remesis/UnSynapsed",
-          "source": "github.com",
-          "summary": "",
-          "publishedAt": "2026-12-29T05:20:50Z",
-          "type": "news",
-          "stars": null,
-          "points": 1
-        },
-        {
-          "title": "Show HN: AntiTox Code VS Code extension is live: AI coding agents in your editor",
-          "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
-          "source": "github.com",
-          "summary": "AntiTox Code (formerly Intelli AI) VS Code extension is now live on the Marketplace. Claude Code, Codex, OpenCode and Antigravity inside VS Code with a real Linux terminal, phone connect to continue chats live, Windows&#x2F;Mac&#x2F;Linux, free and open source. Website: https:&#x2F;&#x2F;antitox-code.pages.dev",
-          "publishedAt": "2026-12-29T04:15:03Z",
-          "type": "news",
-          "stars": null,
-          "points": 1
-        },
-        {
-          "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
-          "url": "https://noricli.dev",
-          "source": "noricli.dev",
-          "summary": "nori CLI is an open source Rust project, with easily decomposed crates, able to orchestrate any agent, running Claude, Codex, Antigravity, Grok, Pi, etc. Any agent that supports ACP works well with this tool. But beyond just a text viewport into your agents’ activity, most of the features everyone uses on the daily aren’t part of the multi-provider protocols: goal loops, session transcripts, forking, btw commands, remote control, handing work from one provider’s agent to another. And those details are a big part of working with agents now, whether it’s four different agents on your laptop, a headless Mac mini somewhere, or intensive builds on an EC2 devbox. And every builder in this space ends up wrangling the same complexity. We hit all of these hurdles throughout the spring and summer, orchestrating hundreds of thousands of sandboxed agent runs for customers who needed isolated “always-on” agents. We built this CLI to act as a “meta-harness” around that complexity, so we could rely on a consistent feature set between different underlying agents. Some of these just need to defer to varying underlying implementations like forking or steering, and others are missing primitives that Anthropic and OpenAI just don’t want to offer! Like delegation between providers, or bringing your session transcript to another provider. Some models work best with the harness they were post-trained with, so we keep that intact. Aside from performance, using the provider harness let&#x27;s you bring any subscription to all of your work. Whether that’s Antigravity on a Gemini subscription, Pi using your ChatGPT sub, or connecting a self-hosted model router to the new agent harness you’re currently building. Because we made this open source and decomposable early on, a lot of users working on custom agents or harnesses just add support for ACP and then make quick use of the nori CLI for their agent’s initial interface. Try it out: npm i -g --ignore-scripts @noriagentic&#x2F;cli Then run nori! Or ask your agents to look at the repo: https:&#x2F;&#x2F;github.com&#x2F;tilework-tech&#x2F;nori-cli Take whichever crates are useful to you, and we’d love to hear what you build. If you’re building your own agent or harness, where do you expect them to run? And what’s the ideal interface you’re building?",
-          "publishedAt": "2026-12-28T22:26:21Z",
-          "type": "news",
-          "stars": null,
-          "points": 4
-        },
-        {
-          "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-          "url": "https://news.ycombinator.com/item?id=51095001",
+          "title": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+          "url": "https://news.ycombinator.com/item?id=51105481",
           "source": "news.ycombinator.com",
-          "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So I decided to build one where even if I shut down my website tomorrow, people could continue using the network. GitHub: https:&#x2F;&#x2F;github.com&#x2F;domegle&#x2F;domegle You don&#x27;t need to register or log in to use Domegle. Domegle features 1. Random video chat – Connect with random strangers, exchange text messages and skip to the next person, just like the original Omegle. 2. Decentralized matchmaking – Each client maintains its own directory of peers and independently searches for someone to connect with. There&#x27;s no central matchmaking server. 3. Peer-to-peer communication – I&#x27;m using Iroh for peer discovery, matchmaking and signaling, and WebRTC for audio, video and text communication. 4. Cross-platform support – Currently, there are three implementations. - Web – Rust, WebAssembly and JavaScript - Desktop – Python and PySide6 - Android – Kotlin and Jetpack Compose 5. Self-hosting – Anyone can host their own version of the website, run a bootstrap node, or host their own Iroh relays, DNS and STUN&#x2F;TURN servers. Anybody can host the website, and still connect with someone using your Android application or another person&#x27;s desktop client. You could technically have a hundred different websites running Domegle, all sharing the same pool of strangers. No accounts, no ads, no subscriptions, and no built-in usage analytics. The project is licensed under AGPL-3.0. Domegle is 18+ only. There&#x27;s currently no moderation, reporting or content filtering. I&#x27;d love to hear your thoughts on the implementation and the idea in general. Please share any problems you encounter or suggestions you have in the replies or on GitHub. Happy to answer any questions.",
-          "publishedAt": "2026-12-28T21:52:42Z",
-          "type": "news",
-          "stars": null,
-          "points": 11
-        },
-        {
-          "title": "OpenHawk – PostHog alternative that's easier to self-host, and open source",
-          "url": "https://github.com/every-app/openhawk",
-          "source": "github.com",
-          "summary": "",
-          "publishedAt": "2026-12-28T21:33:12Z",
+          "summary": "I know deluges of LLM-authored PRs and bug reports have long been an issue for larger open source projects, but over the past month or so I&#x27;ve seen a sudden influx of PRs across a number of projects I help maintain. Weirdly, the PRs all share a couple of things: 1. They&#x27;re all from users with little to no long term contributions on GitHub, who have suddenly opened dozens of PRs and forked hundreds more. 2. The PRs all end with a paragraph like &quot;OpenAI Codex authored, tested and submitted this change for $user&quot; 3. Many of the PRs tackle long open feature requests or minor bugs. 4. I get the feeling that a human isn&#x27;t really in the loop on any of them. Is anyone else seeing this or have any idea what&#x27;s going on? Tokens aren&#x27;t exactly free, so what are these &quot;people&quot; gaining from this?",
+          "publishedAt": "2026-12-29T15:54:00Z",
           "type": "news",
           "stars": null,
           "points": 3
         },
         {
-          "title": "Show HN: Stem Fission, a new music source separation model",
-          "url": "https://github.com/facebookresearch/stem-fission",
-          "source": "github.com",
-          "summary": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals&#x2F;drums&#x2F;bass&#x2F;other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see how far we could push the quality boundary now. Stem Fission achieves a new state-of-the-art result on the MUSDB18-HQ benchmark. But the result I&#x27;m personally most excited about is from our blind listening test. We collected hundreds of ratings from human listeners on the quality of vocal stems, and people rated the outputs of our model just as highly as the ground truth stems (and much higher than prior models). We recently published a research paper on this, and now we’re extremely happy to be open sourcing the weights + inference code under the MIT license! I&#x27;d love to hear what you think, what you end up using it for, and if it falls short of other models for anything. Happy to answer questions! Paper: https:&#x2F;&#x2F;arxiv.org&#x2F;abs&#x2F;2612.27694 GitHub: https:&#x2F;&#x2F;github.com&#x2F;facebookresearch&#x2F;stem-fission Hugging Face: https:&#x2F;&#x2F;huggingface.co&#x2F;facebook&#x2F;stem-fission",
-          "publishedAt": "2026-12-28T21:28:47Z",
-          "type": "news",
-          "stars": null,
-          "points": 104
-        },
-        {
-          "title": "Open-source AI trading bot running rule-based strategies vs. the market",
-          "url": "https://github.com/RenwayAILab/automated-ai-trading-bot",
-          "source": "github.com",
-          "summary": "",
-          "publishedAt": "2026-12-28T20:59:04Z",
+          "title": "Show HN: Spillover, an app for music source separation based on Stem Fission",
+          "url": "https://spillover.igerman.cc/",
+          "source": "spillover.igerman.cc",
+          "summary": "I&#x27;m a recently-graduated sound engineer. After seeing the recent post about Stem Fission ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=51094636 ) and hearing how good the results are, me and an agent created a standalone app to make Stem Fission more portable and easy to use. The app is open-source, MIT and runs on Windows, macOS and Linux. It&#x27;s a full Rust rewrite of the original ( https:&#x2F;&#x2F;github.com&#x2F;facebookresearch&#x2F;stem-fission ) inference engine that works on the CPU, Vulkan and Metal. With the small model, a 3 minute song takes about 15 seconds on an RTX 3090, 2.5 minutes on an M4 MacBook Air and 4.5 minutes on a GTX 970. There is also an egui-based UI where you can see the actual guesses the neural network makes, as well as a CLI version for those that don&#x27;t need it :P I&#x27;d love to know how well it works for you on your hardware. Also, please share your thoughts on the UX and UI!",
+          "publishedAt": "2026-12-29T15:43:17Z",
           "type": "news",
           "stars": null,
           "points": 3
+        },
+        {
+          "title": "Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents",
+          "url": "https://github.com/quaylabshq/thencee",
+          "source": "github.com",
+          "summary": "Hi HN, I&#x27;m Prathamesh. While designing a lot of features for a client using Codex&#x2F;Claude Code, I used to make most of my design&#x2F;feature level decisions in the sessions progressively to stitch the feature by the end, but when I used to share designs to my developer teammates they used to only get the final screens in Figma with some context shared over Slack. And that&#x27;s a loss of a lot of nuances which my teammate&#x27;s agent should have but didn&#x27;t get. So we built Handoffs in Thencee to share that context. You can turn a long-running session into a shareable one via link or MCP and attach relevant memories or skills. Your teammate opens the link, copies the prompt, and pastes it into their agent, or can just simply fetch or create the session handoffs via MCP. If you want to switch between Claude Code and Codex, Thencee starts a new conversation in the other tool with your earlier session as context. Thencee is an open-source macOS app in alpha. Handoff links require Thencee Cloud and expire after seven days.",
+          "publishedAt": "2026-12-29T14:34:58Z",
+          "type": "news",
+          "stars": null,
+          "points": 2
+        },
+        {
+          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "url": "https://kantiai.com/",
+          "source": "kantiai.com",
+          "summary": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have no memory allocation, plain C99, 24 kHz output. You can try both models on our website (processes the audio on your own device, no telemetry). This release supports English text-to-speech application in one voice, and can be embedded and run literally anywhere (ESP32-C3, Raspberry Pi, Low-End Smartphones, Wearables, Toys, Browsers, Home Appliances, Alarms, Intercoms, Medical Devices etc). No GPU required. We are working on new tiny models with different voices and different languages too and will be launching them over the coming days! We&#x27;d love your feedback. We started working on this as a fun experiment wondering if we can get a tiny neural TTS model working on an ESP-8266, we were impressed ourselves by the quality of output we can get out of such a tiny sized model, and kept going full steam ahead! Github: https:&#x2F;&#x2F;github.com&#x2F;kantiai&#x2F;kanti-tts Hugging Face: https:&#x2F;&#x2F;huggingface.co&#x2F;kantiml&#x2F;kanti-tiny",
+          "publishedAt": "2026-12-29T14:34:56Z",
+          "type": "news",
+          "stars": null,
+          "points": 90
+        },
+        {
+          "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps",
+          "url": "https://github.com/MorganDavid/describe-browser",
+          "source": "github.com",
+          "summary": "Malleable software - A malleable piece of software is able to be moulded around a user’s specific preferences rather than being built for mass appeal. Think about something like Windows Notepad. it has zero malleability. You get what you get. Then think about Notion, you can make it what you want it to be if you spend enough time learning how to customize it. We’re seeing more and more people vibe coding software for their own niche interestes&#x2F;preferences. It is a big change from the pre-AI world where we typically left software to big teams and didn’t build it ourself unless we really had a lot of motivation or need. While it’s great to be able to build nich software so quickly, there are problems for us as consumers: We see so often people vibe coding “I made a clone of &lt;X&gt; but better”. I think this stems from people having a few small grievences with something: e.g. “my browser doesn’t collapse the sidebar in the exact way I want&quot;, and thinking “if I copy everything except these few things it’ll be better and everyone will use this instead!”. And, for their own use case maybe they’re right! but, they share it to reddit exepcing everyone to have the same problems. they often don’t. and that’s fine. It’s hard for us as consumers to sort the slop from the well designed. A possible future: I think the future (especially of open-source) is malleable. An experienced team provides you with a robust, well tested, reliable core set of functionality, then users can edit what’s on top of that core set of functionality themselves (probably using AI). A vibe coder with an AI subscription can be trusted to work in low-risk areas, like some simple UI. But, they cannot be trusted with anything involving system design, security, or performance. I’ve been experimenting building software with a separation between core and vibes: 1. Core - this should be well tested and no user should be able to change it. A clear interface is designed by the author who should be a domain expert 2. The vibes - For the low-risk stuff (the stuff where if there’s a bug, it’s probably just annoying rather than devastating): In a browser this looks like the UI for tabs, what happens when you close a tab, what happens when you refresh. Most stuff the user sees like this are low-risk and can be entrusted to an AI. This is the approach I took to building Describe browser. I want people to be able to customize this browser any way they want and share their creations. While keeping the core of the browser robust and not based on vibes. Interested in other peoples thoughts on this approach of separating Core from Vibes.",
+          "publishedAt": "2026-12-29T14:26:54Z",
+          "type": "news",
+          "stars": null,
+          "points": 3
+        },
+        {
+          "title": "Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
+          "url": "https://github.com/randomNinja64/NyoCoder",
+          "source": "github.com",
+          "summary": "I&#x27;ve been working on an open-source (MIT License) Visual Studio extension called NyoCoder and I figured I&#x27;d share it here. This extension brings AI-driven agentic development to Visual Studio 2005-2026. The software is written in .NET 4 (the 2005-2008 build is written in .NET 3.5) and runs on Windows XP or above. The agent can edit files, run commands and web searches, assist with debugging operations, and plenty more. I&#x27;m primarily targeting users of local models and use it myself with a Lemonade server at home running Mistral&#x27;s new NemoChonk Nano model. The OpenAI-compatible Chat Completions and Responses APIs are supported. I&#x27;ve been able to add a few much-needed features as of late, such as - MCP Support - Firecrawl and SearXNG support for web crawling - ChatGPT (Plus&#x2F;Pro) sign-in Thank you for taking a look. If you have any questions or comments, please let me know. Also, if anyone makes anything cool with it, I would really like to see.",
+          "publishedAt": "2026-12-29T14:20:05Z",
+          "type": "news",
+          "stars": null,
+          "points": 1
+        },
+        {
+          "title": "Show HN:Free security skills for AI agents (MIT, open source)",
+          "url": "https://github.com/AbliteratedAIHQ/awesome-abliterated-security",
+          "source": "github.com",
+          "summary": "",
+          "publishedAt": "2026-12-29T13:49:40Z",
+          "type": "news",
+          "stars": null,
+          "points": 2
         }
       ]
     },
@@ -1564,58 +1564,58 @@
       "name": "精选论文与技术文章",
       "items": [
         {
-          "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
-          "url": "http://arxiv.org/abs/2612.44674v1",
+          "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+          "url": "http://arxiv.org/abs/2612.45349v1",
           "source": "arXiv",
-          "summary": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym",
-          "publishedAt": "2026-12-28T11:27:08Z",
+          "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit,",
+          "publishedAt": "2026-12-28T18:46:47Z",
           "type": "paper",
-          "authors": "Georgios Syllas"
+          "authors": "Li Weigang"
         },
         {
-          "title": "Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs",
-          "url": "http://arxiv.org/abs/2612.44641v1",
+          "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+          "url": "http://arxiv.org/abs/2612.45342v1",
           "source": "arXiv",
-          "summary": "Video Large Language Models (VideoLLMs) remain prone to spatial and temporal hallucinations. Existing methods often treat these two types of hallucination in isolation, steering model decoding through spatial or temporal perturbations. However, spatial and temporal understanding jointly emerge from ",
-          "publishedAt": "2026-12-28T10:56:04Z",
+          "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training",
+          "publishedAt": "2026-12-28T18:43:22Z",
           "type": "paper",
-          "authors": "Yukun He"
+          "authors": "Suyu Zhang"
         },
         {
-          "title": "The k-page crossing number of the complete graph",
-          "url": "http://arxiv.org/abs/2612.44632v1",
+          "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+          "url": "http://arxiv.org/abs/2612.45291v1",
           "source": "arXiv",
-          "summary": "In a $k$-page drawing of a graph, all vertices lie on a line and every edge lies in one of $k$ half-planes bounded by this line. We determine the minimum number $ν_k(K_n)$ of crossings in such a drawing of the complete graph: for all $k$ and $n$, $ν_k(K_n)=\\frac12\\sum_{j=1}^{\\lfloor n/k\\rfloor}(j-1)",
-          "publishedAt": "2026-12-28T10:49:21Z",
+          "summary": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and utilization. Most prior work focuses on the first three stages. The fourth stage, utilizat",
+          "publishedAt": "2026-12-28T18:14:40Z",
           "type": "paper",
-          "authors": "Philipp Hungerländer"
+          "authors": "Ivaxi Sheth"
         },
         {
-          "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
-          "url": "http://arxiv.org/abs/2612.44629v1",
+          "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+          "url": "http://arxiv.org/abs/2612.45266v1",
           "source": "arXiv",
-          "summary": "Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of specific responses. However, our diagnostic analysis across five baselines reveals that much of the",
-          "publishedAt": "2026-12-28T10:46:39Z",
+          "summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic progra",
+          "publishedAt": "2026-12-28T17:59:54Z",
           "type": "paper",
-          "authors": "Peng Cui"
+          "authors": "Azizjon Kobilov"
         },
         {
-          "title": "Inference limits tacit collusion among language-model sellers in a uniform-price auction",
-          "url": "http://arxiv.org/abs/2612.44627v1",
+          "title": "SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala",
+          "url": "http://arxiv.org/abs/2612.45263v1",
           "source": "arXiv",
-          "summary": "Firms delegate pricing and bidding to algorithms, and competition authorities ask whether such algorithms can collude without an agreement. Large language models (LLMs) are candidate bidding agents. In a uniform-price auction each seller submits a supply schedule of price and quantity blocks, and on",
-          "publishedAt": "2026-12-28T10:44:45Z",
+          "summary": "Mainstream multilingual Large Language Models (LLMs) still offer limited support for low-resource languages such as Sinhala. We present SinhalaLM, a 32.85M-parameter decoder-only language model trained from scratch on a Sinhala corpus using a compute-aware sizing heuristic. We compare it, under a ma",
+          "publishedAt": "2026-12-28T17:58:45Z",
           "type": "paper",
-          "authors": "Nunzio Lore"
+          "authors": "Chamara Vishwajith"
         },
         {
-          "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
-          "url": "http://arxiv.org/abs/2612.44623v1",
+          "title": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
+          "url": "http://arxiv.org/abs/2612.45238v1",
           "source": "arXiv",
-          "summary": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains hard because directives ",
-          "publishedAt": "2026-12-28T10:41:20Z",
+          "summary": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of ",
+          "publishedAt": "2026-12-28T17:47:34Z",
           "type": "paper",
-          "authors": "Jincheng Wang"
+          "authors": "Yijia Fan"
         }
       ]
     },
@@ -1631,7 +1631,7 @@
           "publishedAt": "2026-12-29T07:41:06Z",
           "type": "tips",
           "language": "Python",
-          "stars": 343242,
+          "stars": 343349,
           "starsToday": null,
           "topics": [
             "awesome",
@@ -1646,7 +1646,7 @@
           "archived": false,
           "createdAt": "2014-06-27T21:00:06Z",
           "pushedAt": "2026-12-29T07:41:06Z",
-          "sizeKb": 7844,
+          "sizeKb": 7891,
           "direction": null,
           "tag": "清单/教程"
         },
@@ -1658,7 +1658,7 @@
           "publishedAt": "2026-12-28T00:13:20Z",
           "type": "tips",
           "language": "Python",
-          "stars": 199195,
+          "stars": 199334,
           "starsToday": null,
           "topics": [
             "awesome",
@@ -1666,8 +1666,8 @@
             "hellogithub",
             "python"
           ],
-          "forks": 13633,
-          "openIssues": 2400,
+          "forks": 13635,
+          "openIssues": 2420,
           "archived": false,
           "createdAt": "2016-05-04T06:24:11Z",
           "pushedAt": "2026-12-28T00:13:20Z",
@@ -1683,7 +1683,7 @@
           "publishedAt": "2026-12-29T06:21:11Z",
           "type": "tips",
           "language": "JavaScript",
-          "stars": 52689,
+          "stars": 52696,
           "starsToday": null,
           "topics": [
             "applications",
@@ -1699,8 +1699,8 @@
             "macos-application",
             "macosx"
           ],
-          "forks": 4039,
-          "openIssues": 350,
+          "forks": 4053,
+          "openIssues": 365,
           "archived": false,
           "createdAt": "2017-11-03T02:35:33Z",
           "pushedAt": "2026-12-29T06:21:11Z",
@@ -1716,7 +1716,7 @@
           "publishedAt": "2026-09-26T00:44:47Z",
           "type": "tips",
           "language": null,
-          "stars": 38211,
+          "stars": 38214,
           "starsToday": null,
           "topics": [
             "artificial-intelligence",
@@ -1749,7 +1749,7 @@
           "publishedAt": "2026-12-05T18:29:00Z",
           "type": "tips",
           "language": null,
-          "stars": 31531,
+          "stars": 31534,
           "starsToday": null,
           "topics": [
             "agent",
@@ -1765,8 +1765,8 @@
             "gpt-engineer",
             "openai"
           ],
-          "forks": 4286,
-          "openIssues": 1754,
+          "forks": 4294,
+          "openIssues": 1760,
           "archived": false,
           "createdAt": "2023-06-19T00:20:06Z",
           "pushedAt": "2026-12-05T18:29:00Z",
@@ -1812,10 +1812,10 @@
           "url": "https://github.com/ultralytics/ultralytics",
           "source": "ultralytics/ultralytics",
           "summary": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
-          "publishedAt": "2026-12-29T07:13:27Z",
+          "publishedAt": "2026-12-29T14:27:01Z",
           "type": "trending",
           "language": "Python",
-          "stars": 64618,
+          "stars": 64620,
           "starsToday": null,
           "topics": [
             "computer-vision",
@@ -1831,12 +1831,12 @@
             "rotated-object-detection",
             "segment-anything"
           ],
-          "forks": 12173,
-          "openIssues": 47,
+          "forks": 12176,
+          "openIssues": 42,
           "archived": false,
           "createdAt": "2022-09-11T16:39:45Z",
-          "pushedAt": "2026-12-29T07:13:27Z",
-          "sizeKb": 74687,
+          "pushedAt": "2026-12-29T14:27:01Z",
+          "sizeKb": 74342,
           "direction": "机器学习与计算机视觉",
           "tag": "清单/教程"
         },
@@ -1845,10 +1845,10 @@
           "url": "https://github.com/ultralytics/yolov5",
           "source": "ultralytics/yolov5",
           "summary": "Ultralytics YOLOv5 in PyTorch for object detection, instance segmentation, classification, training, and export.",
-          "publishedAt": "2026-12-28T19:18:43Z",
+          "publishedAt": "2026-12-29T13:40:12Z",
           "type": "trending",
           "language": "Python",
-          "stars": 58404,
+          "stars": 58403,
           "starsToday": null,
           "topics": [
             "computer-vision",
@@ -1864,12 +1864,12 @@
             "pytorch",
             "tensorrt"
           ],
-          "forks": 17400,
+          "forks": 17402,
           "openIssues": 24,
           "archived": false,
           "createdAt": "2020-05-18T03:45:11Z",
-          "pushedAt": "2026-12-28T19:18:43Z",
-          "sizeKb": 18322,
+          "pushedAt": "2026-12-29T13:40:12Z",
+          "sizeKb": 18368,
           "direction": "机器学习与计算机视觉",
           "tag": "清单/教程"
         },
@@ -1945,7 +1945,7 @@
           "stars": 37286,
           "starsToday": null,
           "topics": [],
-          "forks": 52891,
+          "forks": 52889,
           "openIssues": 15,
           "archived": false,
           "createdAt": "2013-04-29T18:26:36Z",
@@ -1962,7 +1962,7 @@
           "publishedAt": "2026-12-26T04:47:13Z",
           "type": "trending",
           "language": "TypeScript",
-          "stars": 1398,
+          "stars": 1405,
           "starsToday": null,
           "topics": [
             "ai-pricing",
@@ -1979,7 +1979,7 @@
             "gemini-pro"
           ],
           "forks": 83,
-          "openIssues": 38,
+          "openIssues": 37,
           "archived": false,
           "createdAt": "2026-07-16T06:28:46Z",
           "pushedAt": "2026-12-26T04:47:13Z",
